@@ -59,7 +59,7 @@ The LIN protocol was not designed to be a competitor to the controller area netw
 
 
 [[Image:]]
-
+<img  width="650" border="0" src="https://github.com/TheKikGen/HackTheIbus/wiki/Ibus-Inside/lin-subbus.org-1.png"  />
 
 The LIN Consortium has grown beyond just the seven members of the steering circle to include over 20 companies worldwide, including most major automotive OEMs. LIN is already being implemented on cars in Europe. According to the LIN Consortium, the number of LIN nodes is expected to rapidly grow over the next decade to an average of twenty per vehicle, or a worldwide volume of approximately 1.2 billion LIN nodes per year. 
 
